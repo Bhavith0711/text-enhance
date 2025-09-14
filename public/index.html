@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Story Weave - All Stories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <h1>📖 Story Weave</h1>
+        
+        <div class="create-story-card">
+            <h2>Create a New Story</h2>
+            <form id="create-story-form">
+                <input type="text" id="story-title-input" placeholder="Enter a title for your new story..." required>
+                <button type="submit">Start Story</button>
+            </form>
+        </div>
+
+        <hr>
+
+        <div id="stories-list">
+            </div>
+
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-database-compat.js"></script>
+    
+    <script src="app.js"></script>
+</body>
+</html>

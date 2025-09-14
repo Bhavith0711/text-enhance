@@ -1,0 +1,123 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h2 {
+    color: #4a4a4a;
+    text-align: center;
+}
+
+/* Styles for the "Create Story" card */
+.create-story-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+#create-story-form {
+    display: flex;
+    gap: 10px;
+}
+
+#story-title-input {
+    flex-grow: 1;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 30px 0;
+}
+
+/* Container for all the story cards */
+#stories-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+}
+
+/* Styles for a single story card */
+.story-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.story-card h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.story-content {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    min-height: 120px;
+    padding: 15px;
+    background-color: #fafafa;
+    line-height: 1.6;
+    flex-grow: 1;
+    margin-bottom: 15px;
+    white-space: pre-wrap; /* Allows text to wrap */
+}
+
+.add-sentence-form {
+    display: flex;
+}
+
+.sentence-input {
+    flex-grow: 1;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px 0 0 5px;
+    font-size: 14px;
+}
+
+.story-card button {
+    font-size: 14px;
+    border-radius: 0 5px 5px 0;
+}
+
+.clear-btn {
+    width: 100%;
+    margin-top: 10px;
+    background-color: #dc3545;
+    border-radius: 5px;
+}
+
+.clear-btn:hover {
+    background-color: #c82333;
+}
